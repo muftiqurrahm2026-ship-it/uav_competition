@@ -1,16 +1,8 @@
-# Datasets and annotations
+# Keep datasets private
 /data/
 /dataset/
 /prepared_data/
 /training_data_uav_yolo/
-
-# Models and training outputs
-/models/
-/runs/
-*.pt
-*.pth
-*.onnx
-*.engine
 
 # Python cache
 __pycache__/
@@ -20,7 +12,7 @@ __pycache__/
 # Notebook cache
 .ipynb_checkpoints/
 
-# Environments
+# Virtual environments
 .venv/
 venv/
 env/
@@ -36,3 +28,6 @@ Thumbs.db
 # Temporary files
 *.log
 *.tmp
+
+# Generated audit
+submission_audit.csv

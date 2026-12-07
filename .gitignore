@@ -36,3 +36,9 @@ submission_audit.csv
 /runs/submission_audit.csv
 /runs/validation_best_counts.csv
 /runs/validation_best_summary.json
+
+
+
+# Keep only people model weights
+/runs/people_stage3_from_last/people/*
+!/runs/people_stage3_from_last/people/weights/

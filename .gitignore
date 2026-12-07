@@ -31,3 +31,8 @@ Thumbs.db
 
 # Generated audit
 submission_audit.csv
+
+# Local evaluation and audit reports
+/runs/submission_audit.csv
+/runs/validation_best_counts.csv
+/runs/validation_best_summary.json

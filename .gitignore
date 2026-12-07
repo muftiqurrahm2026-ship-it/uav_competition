@@ -1,0 +1,38 @@
+# Datasets and annotations
+/data/
+/dataset/
+/prepared_data/
+/training_data_uav_yolo/
+
+# Models and training outputs
+/models/
+/runs/
+*.pt
+*.pth
+*.onnx
+*.engine
+
+# Python cache
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Notebook cache
+.ipynb_checkpoints/
+
+# Environments
+.venv/
+venv/
+env/
+.env
+.env.*
+
+# IDE and OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Temporary files
+*.log
+*.tmp

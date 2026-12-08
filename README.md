@@ -173,7 +173,7 @@ image2.jpg,5,3
 
 ### Inference Pipeline
 
-![Inference Pipeline](inference_updated.png)
+![Inference Pipeline](inference_updated_1.png)
 
 ### Generate the Submission File
 

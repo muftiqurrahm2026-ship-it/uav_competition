@@ -173,7 +173,7 @@ image2.jpg,5,3
 
 ### Inference Pipeline
 
-![Inference Pipeline](inference.png)
+![Inference Pipeline](inference_updated.png)
 
 ### Generate the Submission File
 
@@ -182,3 +182,4 @@ To generate the submission file, run:
 ```bash
 python final_uav_submission.py --vehicle-weights "runs/vehicle_stage2_from_best/vehicles/weights/best.pt" --people-weights "runs/people_stage3_from_last/people/weights/best.pt" --images "data/validation" --device 0 --imgsz 960 --max-det 1000 --output submission.csv
 ```
+

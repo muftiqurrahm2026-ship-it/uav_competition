@@ -104,3 +104,55 @@ prepared_data/
         └── val/
 ```
 So in here, val data is produced from the 100 randomly sampled images. This allows me to monitor the model's performance during training, evaluate its generalization to unseen images  and it gives me preparation for the final validation dataset.
+
+
+
+### Training Pipeline
+
+![Dual YOLO Training Pipeline](training_pipeline.png)
+
+*Figure: Training pipeline showing two independent YOLOv8 models for vehicle and people detection and localization.*
+
+### Loss Function
+
+During training, both YOLOv8 models minimize a detection loss consisting of three components:
+
+$$
+\boxed{
+\mathcal{L}_{total}
+=
+\lambda_{box}\mathcal{L}_{box}
++
+\lambda_{cls}\mathcal{L}_{cls}
++
+\lambda_{dfl}\mathcal{L}_{dfl}
+}
+$$
+
+Where:
+
+- **Bounding Box Loss (\(\mathcal{L}_{box}\)):** Measures the difference between predicted and ground-truth bounding boxes using Complete Intersection over Union (CIoU). This helps the model accurately localize objects.
+- **Classification Loss (\(\mathcal{L}_{cls}\)):** Uses Binary Cross-Entropy (BCE) to measure how accurately the model predicts object classes.
+- **Distribution Focal Loss (\(\mathcal{L}_{dfl}\)):** Improves bounding-box regression by learning more precise distributions of box coordinates.
+
+For standard Ultralytics YOLOv8 detection training, the default loss weights are:
+
+$$
+\mathcal{L}_{total}
+=
+7.5\mathcal{L}_{box}
++
+0.5\mathcal{L}_{cls}
++
+1.5\mathcal{L}_{dfl}
+$$
+
+During each training iteration, the model parameters are updated to minimize this loss using backpropagation and gradient-based optimization.
+
+### Run Model Training
+
+To train both models, execute:
+
+```bash
+python train_yolo_model.py --model both --weights models/yolov8.pt --epochs 200 --batch 16 --imgsz 960 --device 0
+```

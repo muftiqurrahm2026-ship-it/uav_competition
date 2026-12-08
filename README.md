@@ -183,3 +183,6 @@ To generate the submission file, run:
 python final_uav_submission.py --vehicle-weights "runs/vehicle_stage2_from_best/vehicles/weights/best.pt" --people-weights "runs/people_stage3_from_last/people/weights/best.pt" --images "data/validation" --device 0 --imgsz 960 --max-det 1000 --output submission.csv
 ```
 
+### AI Assistance Acknowledgment
+
+The overall pipeline idea, design, and methodology are entirely my own. I used AI tools solely for coding assistance, organizing the codebase, and preparing the GitHub repository.

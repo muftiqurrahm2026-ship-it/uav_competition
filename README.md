@@ -108,7 +108,7 @@ So in here, val data is produced from the 100 randomly sampled images. This allo
 
 ### Training Pipeline
 
-![Dual YOLO Training Pipeline](training_pipeline.png)
+![Dual YOLO Training Pipeline](training_updated.png)
 
 *Figure: Training pipeline showing two independent YOLOv8 models for vehicle and people detection and localization.*
 
